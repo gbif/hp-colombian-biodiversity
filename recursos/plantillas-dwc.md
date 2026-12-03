@@ -285,7 +285,7 @@ Use estas plantillas si sus datos:
 * Incluyen recursos multimedia como imágenes, videos, sonidos, etc. almacenados en un repositorio externo y cuyos contenidos pueden ser accedidos vía URL. 
 * Corresponde a listas de especies con información de distribución de la especie, tales como país, localidad, habitat, estado de amenaza, etc.
 
-Tambié puede consultar la [documentación oficial de las extensiones](https://rs.gbif.org/extensions.html).
+También puede consultar la [documentación oficial de las extensiones](https://rs.gbif.org/extensions.html).
 
 <details>
     <summary markdown="span"><b><a href="https://drive.google.com/uc?export=download&id=1vwX9JUx_219CVTF2HrDj7eEukFJyZd2P">Permisos GGBN</a></b></summary>
@@ -337,7 +337,7 @@ Tambié puede consultar la [documentación oficial de las extensiones](https://r
 </details>
 
 <details>
-    <summary markdown="span"><b><a href="https://drive.google.com/uc?export=download&id=1D6iPffI-C5PjiatPMKUVf2wNAAXrsvfm">Datos derivados de ADN</a></b></summary>
+    <summary markdown="span"><b><a href="https://drive.google.com/uc?id=1D6iPffI-C5PjiatPMKUVf2wNAAXrsvfm&authuser=2&export=download">Datos derivados de ADN</a></b></summary>
     <p><i>Revisada y editada 2026-12</i></p>
 	
 </details>
