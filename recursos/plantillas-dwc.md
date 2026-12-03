@@ -337,9 +337,9 @@ Tambié puede consultar la [documentación oficial de las extensiones](https://r
 </details>
 
 <details>
-    <summary markdown="span"><b><a href="https://drive.google.com/uc?export=download&id=1M4NGrvLypCkpkUYVNqyxsNQvOk6BMWc-">Datos derivados de ADN</a></b></summary>
-    <p><i>Revisada y editada 2024-06</i></p>
-    
+    <summary markdown="span"><b><a href="https://drive.google.com/uc?export=download&id=1D6iPffI-C5PjiatPMKUVf2wNAAXrsvfm">Datos derivados de ADN</a></b></summary>
+    <p><i>Revisada y editada 2026-12</i></p>
+	
 </details>
 
 ---
