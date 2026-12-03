@@ -337,7 +337,7 @@ También puede consultar la [documentación oficial de las extensiones](https://
 </details>
 
 <details>
-    <summary markdown="span"><b><a href="https://drive.google.com/uc?id=1D6iPffI-C5PjiatPMKUVf2wNAAXrsvfm&authuser=2&export=download">Datos derivados de ADN</a></b></summary>
+    <summary markdown="span"><b><a href="https://docs.google.com/spreadsheets/d/1D6iPffI-C5PjiatPMKUVf2wNAAXrsvfm/export?format=xlsx">Datos derivados de ADN</a></b></summary>
     <p><i>Revisada y editada 2026-12</i></p>
 	
 </details>
