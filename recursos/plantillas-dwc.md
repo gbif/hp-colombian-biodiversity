@@ -364,3 +364,18 @@ Use esta plantilla si sus datos:
     
 </details>
 
+### Publicación de registros biológicos asociados a permisos de colecta de especímenes, otorgados por Parques Nacionales Naturales de Colombia
+
+Esta plantilla contiene todos los elementos del estándar Darwin Core (DwC) para la documentación de registros biológicos acorde con los requerimientos de Parques Nacionales Naturales de Colombia asociados a permisos de colecta de especímenes.
+
+Use esta plantilla si sus datos las siguientes condiciones:
+
+* Corresponden a datos obtenidos en el marco de un permiso de colecta otorgado por Parques Nacionales Naturales de Colombia
+* Contiene datos continentales o marinos asociados a áreas protegidas.
+
+<details>
+    <summary markdown="span"><b><a href="https://docs.google.com/spreadsheets/d/15xaCjIvRsC06fHGiLyBGPyPNbgMxZEml/export?format=xlsx">Descargar última versión v1.0</a></b></summary>
+    <p><i>Revisada y editada 2025-11</i></p>
+    
+</details>
+
