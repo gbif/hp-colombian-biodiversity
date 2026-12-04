@@ -13,7 +13,7 @@ En los últimos 20 años, los métodos moleculares han demostrado un enorme pote
 
 ## La importancia de publicar datos de ADN
 
-La aplicación de métodos moleculares no se limita a los organismos invisibles; también son útiles para especies que se pueden observar, como algunos peces; sin embargo, registrarlos con métodos tradicionales puede ser costoso, invasivo y demandante. El ADN ambiental permite detectarlos de forma no invasiva y con menor esfuerzo<sup>2</sup>.
+La aplicación de métodos moleculares no se limita a los organismos invisibles, también son útiles para especies que se pueden observar, como algunos peces; sin embargo, registrarlos con métodos tradicionales puede ser costoso, invasivo y demandante. El ADN ambiental permite detectarlos de forma no invasiva y con menor esfuerzo<sup>2</sup>.
 Los datos de ADN permiten registrar la presencia —incluso pasada— de organismos, sin necesidad de contar siempre con muestras físicas. Su publicación bajo licencias de acceso abierto permite realizar estudios sobre organismos, que sean visibles o no, aportan información clave sobre la biodiversidad y sus posibilidades de conservación.
 
 <div class="video-container"><iframe src="https://www.youtube.com/embed/bosYVplJheo?si=gPtENQH9q7kft3s3" width="560" height="315" title="Siguiendo la huella del ADN Ambiental " frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
