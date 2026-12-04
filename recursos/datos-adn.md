@@ -11,12 +11,12 @@ height: 41vh
 
 En los últimos 20 años, los métodos moleculares han demostrado un enorme potencial para documentar la diversidad de la vida en la Tierra. Incluso, sustratos aparentemente inertes como suelo o agua de mar están llenos de señales de vida. Gracias al análisis de ADN, sabemos que organismos como hongos, insectos, bacterias, archaeas y oomycetes están presentes en todas partes, aunque no los veamos directamente<sup>1</sup>.
 
-## El valor de publicar datos de ADN
+## La importancia de publicar datos de ADN
 
 La aplicación de métodos moleculares no se limita a los organismos invisibles; también son útiles para especies que se pueden observar, como algunos peces; sin embargo, registrarlos con métodos tradicionales puede ser costoso, invasivo y demandante. El ADN ambiental permite detectarlos de forma no invasiva y con menor esfuerzo<sup>2</sup>.
 Los datos de ADN permiten registrar la presencia —incluso pasada— de organismos, sin necesidad de contar siempre con muestras físicas. Su publicación bajo licencias de acceso abierto permite realizar estudios sobre organismos, que sean visibles o no, aportan información clave sobre la biodiversidad y sus posibilidades de conservación.
 
-![Arbol de decisión](/assets/images/noticias_eventos/2026/cover-temporal-adn-vladimir.jpg "image_tooltip")
+<div class="video-container"><iframe src="https://player.vimeo.com/video/473377963" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Categorías de datos
 
