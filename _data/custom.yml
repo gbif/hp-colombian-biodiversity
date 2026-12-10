@@ -6,7 +6,7 @@ gacetero:
 reporte_actual:
   klass: iframe-box
   markdownContent: |
-    <iframe width="600" height="4413" src="https://datastudio.google.com:/embed/reporting/733e2d15-42a2-42ab-8bcd-4e0106ae6de2/page/Ge2V" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+    <iframe width="600" height="4413" src="https://datastudio.google.com/u/0/reporting/733e2d15-42a2-42ab-8bcd-4e0106ae6de2/page/Ge2V" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
 
 markdown_reporte:
   markdownContent: |
