@@ -3,7 +3,7 @@ preTitle: 22 de septiembre, 2026
 title: "Redescubriendo la distribución del cacao con el uso de datos abiertos sobre biodiversidad"
 description: "_En este nuevo caso, se evidencia cómo actividades humanas previas a la colonización pudieron haber influido en la distribución del cacao en América y el resto del mundo._"
 date: 2026-09-22
-categories: ["Caso de uso", "Datos abiertos", “Distribución de especies”, “Cacao”, “Matheus Colli-Silva”, "Internacional", "2026"]
+categories: ["Caso de uso", "Datos abiertos", "Distribución de especies", "Cacao", "Matheus Colli-Silva", "Internacional", "2026"]
 background: /assets/images/noticias_eventos/2026/2026-09-22-portada-caso-distribucion-de-cacao.png
 
 
