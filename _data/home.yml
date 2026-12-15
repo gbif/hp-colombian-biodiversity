@@ -95,6 +95,17 @@ splitGruposdeInteres:
 # Noticias
 noticias:
   features:
+    - preTitle: 15 de diciembre, 2026
+      title: "La CNTI y el reconocimiento de los Pueblos Indígenas en el cuidado de la biodiversidad" 
+      description: |      # required
+       La colaboración entre la Comisión Nacional de Territorios Indígenas (CNTI) y el SiB Colombia permite presentar este caso, que muestra cómo compartir y usar datos abiertos puede ayudar a visibilizar el papel vital de los Pueblos Indígenas en la conservación socioambiental del país.
+      # img required
+      background: /assets/images/noticias_eventos/2026/2026-12-15-portada-caso-cnti.png 
+      cta:
+      - text: Ver más
+        href: /post/2026/caso-cnti/
+        isPrimary: false
+        
     - preTitle: 23 de noviembre, 2026
       title: "La biodiversidad costera y la ciencia participativa protagonizan los destacados de octubre" 
       description: |      # required
@@ -148,39 +159,6 @@ noticias:
       cta:
       - text: Ver más
         href: /post/2026/destacados-julio/
-        isPrimary: false
-        
-    - preTitle: 17 de julio, 2026
-      title: "Tres nuevos publicadores y una autoridad ambiental que suma miles de registros: así fue junio en el SiB Colombia" 
-      description: |      # required
-       Primates en el Putumayo, aves en el Cesar y fauna en el Valle: tres organizaciones se suman a la red, mientras la CAR, Bogotá y dos colecciones biológicas amplían sus datos.
-      # img required
-      background: /assets/images/noticias_eventos/2026/2026-07-17-destacados_junio.jpg 
-      cta:
-      - text: Ver más
-        href: /post/2026/destacados-junio/
-        isPrimary: false
-        
-    - preTitle: 01 de julio, 2026
-      title: "Cámaras trampa, hongos de altura y polillas nocturnas: un vistazo a los datos que organizaciones de todo el país compartieron con el mundo en mayo." 
-      description: |      # required
-       Una corporación forestal, una consultora ambiental y tres institutos de investigación entre los destacados de mayo
-      # img required
-      background: /assets/images/noticias_eventos/2026/2026-07-01-destacados_mayo2026.jpg
-      cta:
-      - text: Ver más
-        href: /post/2026/destacados-mayo/
-        isPrimary: false
-        
-    - preTitle: 29 de mayo, 2026
-      title: "Un resguardo indígena, empresas, asociaciones y universidades entre los destacados de abril." 
-      description: |      # required
-       Peces, aves, hongos, flora y macroinvertebrados: un vistazo a los datos que organizaciones de todo el país compartieron con el mundo en abril.
-      # img required
-      background: /assets/images/noticias_eventos/2026/2026-05-29-destacados-abril.jpg
-      cta:
-      - text: Ver más
-        href: /post/2026/destacados-abril/
         isPrimary: false
            
         
