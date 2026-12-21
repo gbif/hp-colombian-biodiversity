@@ -95,6 +95,17 @@ splitGruposdeInteres:
 # Noticias
 noticias:
   features:
+    - preTitle: 18 de diciembre, 2026
+      title: "Un viaje por montañas, ríos y llanos: así fue noviembre en el SiB Colombia" 
+      description: |      # required
+       En noviembre, las universidades, fundaciones y empresas recorrieron los ecosistemas colombianos con datos de fauna, orquídeas,  bacterias y hongos en el SiB Colombia.
+      # img required
+      background: /assets/images/noticias_eventos/2026/2026-12-18-destacados-noviembre.png
+      cta:
+      - text: Ver más
+        href: /post/2026/destacados-noviembre/
+        isPrimary: false
+        
     - preTitle: 15 de diciembre, 2026
       title: "La CNTI y el reconocimiento de los Pueblos Indígenas en el cuidado de la biodiversidad" 
       description: |      # required
