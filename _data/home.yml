@@ -100,7 +100,7 @@ noticias:
       description: |      # required
        En noviembre, las universidades, fundaciones y empresas recorrieron los ecosistemas colombianos con datos de fauna, orquídeas,  bacterias y hongos en el SiB Colombia.
       # img required
-      background: /assets/images/noticias_eventos/2026/2026-12-18-destacados-noviembre.png
+      background: /assets/images/noticias_eventos/2026/2026-12-31-destacados-noviembre-2026.png
       cta:
       - text: Ver más
         href: /post/2026/destacados-noviembre/
