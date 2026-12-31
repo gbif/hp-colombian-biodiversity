@@ -4,7 +4,7 @@ title: "Un viaje por montañas, ríos y llanos: así fue noviembre en el SiB Col
 description: "_En noviembre, las universidades, fundaciones y empresas recorrieron los ecosistemas colombianos con datos de fauna, orquídeas,  bacterias y hongos en el SiB Colombia._"
 date: 2026-12-18
 categories: ["Publicación", "Datos abiertos", "Noviembre", "Destacados SiB", "2026"]
-background: assets/images/noticias_eventos/2026/2026-12-18-destacados-noviembre.png
+background: assets/images/noticias_eventos/2026/2026-12-31-destacados-noviembre-2026.png
 
 
 ---
